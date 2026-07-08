@@ -58,3 +58,4 @@ https://SEU_USUARIO.github.io/polices-lp/apps/monitix-stock-alerts/
 - **E-mail de contato:** altere `privacy@siegeappp.com` na política do Monitix
 - **Data de atualização:** atualize o campo "Last updated" ao modificar a política
 # policies-privacy
+# policies-privacy
