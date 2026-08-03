@@ -5,12 +5,14 @@ Site estático para hospedar políticas de privacidade de múltiplos apps móvei
 ## Estrutura
 
 ```
-polices-lp/
+policies-privacy/
 ├── index.html                        # Lista todos os apps
 ├── css/style.css                     # Estilos compartilhados
 ├── apps/
-│   └── monitix-stock-alerts/
-│       └── index.html                # Política do Monitix Stock Alerts
+│   ├── monitix-stock-alerts/
+│   │   └── index.html                # Política do Monitix Stock Alerts
+│   └── clock-alarm-timer-stopwatch/
+│       └── index.html                # Política do Clock Alarm Timer Stopwatch
 └── .nojekyll
 ```
 
@@ -19,6 +21,7 @@ Cada app tem sua própria URL:
 | App | URL |
 |-----|-----|
 | Monitix Stock Alerts | `/apps/monitix-stock-alerts/` |
+| Clock Alarm Timer Stopwatch | `/apps/clock-alarm-timer-stopwatch/` |
 
 ## Publicar no GitHub Pages
 
